@@ -27,7 +27,9 @@ test -e ~/.darwin &&
   # Herd injected PHP binary.
   export PATH="$HOME/Library/Application Support/Herd/bin:$PATH" &&
   # Composer global bin
-  export PATH="$HOME/.composer/vendor/bin:$PATH"
+  export PATH="$HOME/.composer/vendor/bin:$PATH" &&
+  # Add .NET Core SDK tools
+  export PATH="$HOME/.dotnet/tools:$PATH"
 
 test -e ~/.linux &&
   alias ls="ls --color=auto" &&
