@@ -10,6 +10,8 @@ export SPICETIFY_CONFIG="$HOME/.config/spicetify"
 # https://github.com/fish-shell/fish-shell/releases/tag/3.2.0
 export PATH="$PATH:/usr/local/bin"
 export PATH="$PATH:$HOME/.yarn/bin"
+# User-local binaries (e.g. Claude Code native install). Prepended so it wins.
+export PATH="$HOME/.local/bin:$PATH"
 
 # Load OS-specific configs
 # TODO: horrible ugly hacky way to get cross-shell conditionals...
