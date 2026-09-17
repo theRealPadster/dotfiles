@@ -1,1 +1,7 @@
 .DS_Store
+
+# Claude Code — tracked in its own private repo (~/.claude/.git), not here.
+# Ignored entirely so nothing is version-controlled twice. ~/.claude is ~1GB
+# and mostly session state: transcripts of client work, every prompt typed,
+# and the contents of what was worked on.
+.claude/
