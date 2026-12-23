@@ -30,6 +30,9 @@ test -e ~/.darwin &&
   export PATH="$HOME/Library/Application Support/Herd/bin:$PATH" &&
   # Composer global bin
   export PATH="$HOME/.composer/vendor/bin:$PATH" &&
+  # pnpm global bin
+  export PNPM_HOME="$HOME/Library/pnpm" &&
+  export PATH="$PNPM_HOME:$PATH" &&
   # Add .NET Core SDK tools
   export PATH="$HOME/.dotnet/tools:$PATH"
 
@@ -39,4 +42,7 @@ test -e ~/.linux &&
   alias addr="ip addr | grep -Eo '([0-9]+\.){3}([0-9]+)' | grep -Ev '255\$|(127.0.0.1)|(255.255.255.0)|(192.168.0.255)'" &&
   export LIBVA_DRIVER_NAME="vdpau" &&
   export VDPAU_DRIVER="nvidia" &&
+  # pnpm global bin
+  export PNPM_HOME="$HOME/.local/share/pnpm" &&
+  export PATH="$PNPM_HOME:$PATH" &&
   export VISUAL="gedit"
