@@ -1,22 +1,6 @@
 [user]
 	name = Isaac Maier
-	# Personal by default. Work repos override this below, by their remote's org
-	# rather than by anything per-repo — nothing under ~/Sources sets a local
-	# user.email, so without this every work commit went out as personal.
-	email = padspambox@gmail.com
-
-# Him & Her work, and the boss's account, which also hosts client repos.
-# `hasconfig:remote.*.url` needs git 2.36+; it matches against the repo's own
-# remotes, so a fresh clone is correct with no setup.
-#
-# The address itself lives in ~/.gitconfig-work, which is deliberately NOT in
-# the dotfiles repo — that repo is public and the work address stays out of it.
-# ⚠️ A missing include is silently ignored by git, so on a new machine work
-# repos fall back to personal until that file is created. See ~/.claude/CLAUDE.md.
-[includeIf "hasconfig:remote.*.url:*github.com*Him-Her/**"]
-	path = ~/.gitconfig-work
-[includeIf "hasconfig:remote.*.url:*github.com*ImpishDelight/**"]
-	path = ~/.gitconfig-work
+	email = isaacmailbox42@gmail.com
 [init]
 	defaultBranch = main
 [pull]
@@ -25,3 +9,8 @@
 	editor = code --wait
 [credential "https://git.heroku.com"]
 	helper = !heroku git:credentials
+[credential]
+	helper = cache --timeout=36000
+[commit]
+	gpgsign = false
+
