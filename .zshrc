@@ -97,3 +97,12 @@ case "$OSTYPE" in
     # ...
   ;;
 esac
+
+
+# pnpm
+export PNPM_HOME="/Users/isaac/Library/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME:"*) ;;
+  *) export PATH="$PNPM_HOME:$PATH" ;;
+esac
+# pnpm end
